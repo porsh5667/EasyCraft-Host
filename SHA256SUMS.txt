@@ -1,0 +1,4 @@
+108c35b400e5831e9bd416d07f5ebb7d2b79b17b17025241497c1b9376e5dc3f  EasyCraftCore-0.2.0-Plugin-Pack.zip
+953d55f3071b723ae383f83e0714999e4661adc8eee1b5a61a251ca14d18eb75  EasyCraftHost-1.0.2-Source.zip
+386671dbcdd1e3652b3eaf81358a3874eb3b9deea51340f30ca1189168d4bb0d  EasyCraftHost-1.0.2-Update.zip
+09e9485fb353aa3e7444adfab319fec7edfd58e0331e1db3605808128ac121f6  EasyCraftHost-1.0.2-Windows-x64.zip
